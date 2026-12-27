@@ -7,7 +7,14 @@
   "0003 50 yil jimlik; qarg'ish yo'q, hamma birinchi bo'lishni kutgan",
   "kanaldagi uzun videolar: zombi shahri, Santa shahri, Every Year He Ruins Our Holidays, vaqt bilan to'lash"
  ],
- "videos": [],
+ "videos": [
+  {
+   "ep": "0001",
+   "id": "JQ3tVi44wIY",
+   "uploaded": "2026-12-27",
+   "publish_at": "2026-12-27T20:30:00+05:00"
+  }
+ ],
  "ideas": [
   "everyone plays football",
   "everyone sends their children outside at night",
@@ -24,5 +31,15 @@
   "subs": 4,
   "views": 332,
   "videos": 4
- }
+ },
+ "queue": [
+  {
+   "ep": "0002",
+   "url": "https://raw.githubusercontent.com/qilishbek2002-glitch/inthistown-agents/videos/0002.mp4"
+  },
+  {
+   "ep": "0003",
+   "url": "https://raw.githubusercontent.com/qilishbek2002-glitch/inthistown-agents/videos/0003.mp4"
+  }
+ ]
 }

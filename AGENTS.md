@@ -11,6 +11,13 @@ Egasi 2026-12-27 da qaror qildi: kuniga 3 ta Shorts, Friday so'ramasdan ommaga c
 4. To'xtatish: YouTube ogohlantirishi, strike, video o'chirilishi yoki ketma-ket 2 kun xato bo'lsa, `paused: true` qilib, egasiga xabar beradi.
 5. Agar bugungi sana uchun 3 ta video allaqachon yozilgan bo'lsa, yangisini yuklamaydi.
 
+## Navbat va yuklash limiti
+Windsor bepul tarifi kuniga 1 ta YouTube yuklashga ruxsat beradi (Toshkent vaqti 13:00 da yangilanadi). Limitni boshqa ulanish yoki akkaunt orqali aylanib o'tish mumkin emas.
+- Friday `queue` dan eng eskisini yuklaydi, limit ruxsat bersa kuniga 3 tagacha. "daily limit" javobi kelsa, to'xtaydi, xato deb hisoblamaydi va `paused` qilmaydi.
+- Bir kunda 1 ta bo'lsa vaqti 20:00, 2 ta bo'lsa 20:00 va 03:00, 3 ta bo'lsa 20:00, 03:00, 06:00.
+- EDIT faqat navbatda 3 tadan kam qolsa, 3 taga yetguncha yangi video yasaydi. Ortiqcha yasamaydi.
+- publish.sh bo'limni butunlay almashtiradi, shuning uchun navbatdagi eski MP4 larni avval yuklab olib, hammasini birga beradi.
+
 ## Jarvis (statistika)
 Kanal va oxirgi 30 video raqamlarini Windsor `youtube` dan oladi (avval get_fields). Raqam oylab topilmaydi, yo'q bo'lsa "ma'lumot yo'q" deyiladi. 48 soatdan yosh videoga baho bermaydi. Xulosa EDIT uchun bitta amaliy ko'rsatma bo'ladi (mavzu, hook yoki davomiylik).
 
