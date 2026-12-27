@@ -1,0 +1,375 @@
+{
+ "title": "In This Town, Nobody Goes Outside After Dark",
+ "description": "In this town, every door locks at nine. One night, he opened his.\n\nNew strange towns every day.\n\n#shorts #story #animation #scarystories",
+ "tags": [
+  "in this town",
+  "animated story",
+  "strange town",
+  "short story",
+  "animation",
+  "mystery"
+ ],
+ "seed": 3,
+ "voice": "am_michael",
+ "speed": 1.06,
+ "music": "mystery",
+ "cast": {
+  "sam": {
+   "shirt": "#e4572e",
+   "pants": "#2f4b7c",
+   "hair": "#4a2c1a"
+  },
+  "tim": {
+   "kid": true,
+   "shirt": "#ffd34d",
+   "pants": "#3c7d5a",
+   "hair": "#c98a3a"
+  },
+  "mom": {
+   "shirt": "#8a5bc7",
+   "pants": "#38305a",
+   "hair": "#2a1a16",
+   "style": "long"
+  },
+  "man": {
+   "shirt": "#3f8f6b",
+   "pants": "#5a4632",
+   "hat": "#a5502f"
+  },
+  "shade": {
+   "kind": "shade"
+  }
+ },
+ "lines": [
+  {
+   "text": "In this town, nobody goes outside after dark.",
+   "set": "street",
+   "time": "dusk",
+   "cam": "push",
+   "zoom": 1.05,
+   "actors": [
+    {
+     "who": "sam",
+     "x": 0.2,
+     "z": -3,
+     "to": [
+      0.1,
+      0.2
+     ],
+     "act": "run",
+     "mood": "scared"
+    },
+    {
+     "who": "mom",
+     "x": -1.9,
+     "z": -5,
+     "to": [
+      -1.7,
+      -1.2
+     ],
+     "act": "run",
+     "mood": "scared"
+    },
+    {
+     "who": "man",
+     "x": 2,
+     "z": -7,
+     "to": [
+      1.8,
+      -2.2
+     ],
+     "act": "run",
+     "mood": "scared"
+    }
+   ]
+  },
+  {
+   "text": "At nine, every door locks.",
+   "set": "street",
+   "time": "night",
+   "windows": 1,
+   "cam": "wide",
+   "sfx": "lock",
+   "props": [
+    {
+     "type": "sign",
+     "x": 0,
+     "z": 1,
+     "text": "INSIDE\nBY 9 PM"
+    }
+   ]
+  },
+  {
+   "text": "Then they come.",
+   "set": "street",
+   "time": "night",
+   "cam": "low",
+   "sfx": "boom",
+   "gap": 0.45,
+   "actors": [
+    {
+     "who": "shade",
+     "x": 0,
+     "z": -3,
+     "to": [
+      0,
+      0
+     ],
+     "act": "walk"
+    },
+    {
+     "who": "shade",
+     "x": -2.2,
+     "z": -7,
+     "to": [
+      -2,
+      -3.5
+     ],
+     "act": "walk"
+    },
+    {
+     "who": "shade",
+     "x": 2.3,
+     "z": -9,
+     "to": [
+      2.1,
+      -5
+     ],
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "They never knock. They just stand there, all night, in front of our houses.",
+   "set": "porch",
+   "time": "night",
+   "cam": "pull",
+   "focus": [
+    0,
+    0.7,
+    1.4
+   ],
+   "zoom": 0.8,
+   "actors": [
+    {
+     "who": "shade",
+     "x": -1.25,
+     "z": 1.6,
+     "face": 0
+    },
+    {
+     "who": "shade",
+     "x": 1.25,
+     "z": 1.8,
+     "face": 0
+    }
+   ]
+  },
+  {
+   "text": "One night, my little brother left his bear on the porch.",
+   "set": "porch",
+   "time": "night",
+   "windows": 1,
+   "cam": "push",
+   "focus": [
+    -0.45,
+    -0.2,
+    0
+   ],
+   "props": [
+    {
+     "type": "bear",
+     "x": 0.35,
+     "y": 0.2,
+     "z": -0.75,
+     "s": 1.4
+    }
+   ],
+   "actors": [
+    {
+     "who": "tim",
+     "x": -1.45,
+     "z": 0.1,
+     "y": 0.05,
+     "face": 60,
+     "mood": "sad",
+     "act": "point"
+    }
+   ],
+   "zoom": 0.8
+  },
+  {
+   "text": "So I opened the door.",
+   "set": "home",
+   "time": "night",
+   "dark": 1,
+   "cam": "over",
+   "focus": [
+    1.25,
+    0,
+    0
+   ],
+   "sfx": "lock",
+   "actors": [
+    {
+     "who": "sam",
+     "x": 2.1,
+     "z": -0.6,
+     "to": [
+      2.2,
+      -2.6
+     ],
+     "face": 180,
+     "act": "walk"
+    },
+    {
+     "who": "tim",
+     "x": 0.35,
+     "z": -1.2,
+     "face": 100,
+     "act": "scared",
+     "mood": "scared"
+    }
+   ],
+   "zoom": 0.78
+  },
+  {
+   "text": "The tall one picked it up, and gave it back.",
+   "set": "porch",
+   "time": "night",
+   "windows": 1,
+   "cam": "pull",
+   "focus": [
+    0,
+    0.5,
+    1.2
+   ],
+   "actors": [
+    {
+     "who": "shade",
+     "x": -1.2,
+     "z": 1.2,
+     "face": 80,
+     "act": "give",
+     "hold": "bear"
+    },
+    {
+     "who": "sam",
+     "x": 1.0,
+     "z": 1.2,
+     "face": -70,
+     "mood": "shock",
+     "act": "reach"
+    }
+   ],
+   "zoom": 0.95
+  },
+  {
+   "text": "\"Go back inside,\" it whispered. \"It's awake.\"",
+   "set": "street",
+   "time": "night",
+   "cam": "close",
+   "focus": [
+    0,
+    1.15,
+    0
+   ],
+   "voice": "am_onyx",
+   "speed": 0.88,
+   "gap": 0.4,
+   "actors": [
+    {
+     "who": "shade",
+     "x": 0,
+     "z": 0,
+     "face": 8
+    }
+   ]
+  },
+  {
+   "text": "They were never hunting us. They were guarding us.",
+   "set": "street",
+   "time": "night",
+   "windows": 1,
+   "cam": "rise",
+   "actors": [
+    {
+     "who": "shade",
+     "x": 0,
+     "z": 1,
+     "face": 180
+    },
+    {
+     "who": "shade",
+     "x": -2.2,
+     "z": -1.5,
+     "face": 180
+    },
+    {
+     "who": "shade",
+     "x": 2.2,
+     "z": -1.5,
+     "face": 180
+    },
+    {
+     "who": "shade",
+     "x": -2.4,
+     "z": -5,
+     "face": 180
+    },
+    {
+     "who": "shade",
+     "x": 2.4,
+     "z": -5,
+     "face": 180
+    }
+   ]
+  },
+  {
+   "text": "From the thing under the street.",
+   "set": "street",
+   "time": "night",
+   "cam": "wide",
+   "shake": 1,
+   "sfx": "boom",
+   "gap": 0.35,
+   "props": [
+    {
+     "type": "crack",
+     "x": 0,
+     "z": 0.6,
+     "s": 1.1
+    },
+    {
+     "type": "eye",
+     "x": 0,
+     "z": -0.9,
+     "y": 0.15,
+     "s": 1.25
+    }
+   ],
+   "focus": [
+    0,
+    -1.5,
+    0
+   ]
+  },
+  {
+   "text": "And that's why, in this town...",
+   "set": "street",
+   "time": "dusk",
+   "cam": "close",
+   "gap": 0.05,
+   "actors": [
+    {
+     "who": "sam",
+     "x": 0,
+     "z": 0,
+     "face": 5,
+     "mood": "scared",
+     "talk": true
+    }
+   ]
+  }
+ ]
+}

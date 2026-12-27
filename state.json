@@ -1,0 +1,28 @@
+{
+ "paused": false,
+ "next": 4,
+ "used": [
+  "0001 tunda chiqish mumkin emas; soyali posbonlar",
+  "0002 obunachilar soni bosh ustida; hamma raqamini o'chiradi",
+  "0003 50 yil jimlik; qarg'ish yo'q, hamma birinchi bo'lishni kutgan",
+  "kanaldagi uzun videolar: zombi shahri, Santa shahri, Every Year He Ruins Our Holidays, vaqt bilan to'lash"
+ ],
+ "videos": [],
+ "ideas": [
+  "everyone plays football",
+  "everyone sends their children outside at night",
+  "the more you talk, the shorter your life",
+  "after age 5 everyone lives alone",
+  "alone on Mars"
+ ],
+ "channel": {
+  "id": "UCvA3_h7Zd_UQ4J2-OfwTgeQ",
+  "title": "InThisTown!"
+ },
+ "baseline": {
+  "date": "2026-12-27",
+  "subs": 4,
+  "views": 332,
+  "videos": 4
+ }
+}
