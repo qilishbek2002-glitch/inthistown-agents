@@ -1,11 +1,13 @@
 {
  "paused": false,
- "next": 4,
+ "next": 6,
  "used": [
   "0001 tunda chiqish mumkin emas; soyali posbonlar",
   "0002 obunachilar soni bosh ustida; hamma raqamini o'chiradi",
   "0003 50 yil jimlik; qarg'ish yo'q, hamma birinchi bo'lishni kutgan",
-  "kanaldagi uzun videolar: zombi shahri, Santa shahri, Every Year He Ruins Our Holidays, vaqt bilan to'lash"
+  "0004 Marsda aholi 1 kishi, radioga javob berma; yuzlab yolg'iz shaharchalar bor ekan",
+  "0005 bitta penalti hammasini hal qiladi; mer ataylab yutqazadi, chunki mer hech qachon keta olmaydi",
+  "kanaldagi uzun videolar: zombi shahri, Santa shahri, Every Year He Ruins Our Holidays, vaqt bilan to'lash, Kids Rule the Adults"
  ],
  "videos": [
   {
@@ -22,11 +24,9 @@
   }
  ],
  "ideas": [
-  "everyone plays football",
   "everyone sends their children outside at night",
   "the more you talk, the shorter your life",
-  "after age 5 everyone lives alone",
-  "alone on Mars"
+  "after age 5 everyone lives alone"
  ],
  "channel": {
   "id": "UCvA3_h7Zd_UQ4J2-OfwTgeQ",
@@ -42,6 +42,22 @@
   {
    "ep": "0003",
    "url": "https://raw.githubusercontent.com/qilishbek2002-glitch/inthistown-agents/videos/0003.mp4"
+  },
+  {
+   "ep": "0004",
+   "url": "https://raw.githubusercontent.com/qilishbek2002-glitch/inthistown-agents/videos/0004.mp4"
+  },
+  {
+   "ep": "0005",
+   "url": "https://raw.githubusercontent.com/qilishbek2002-glitch/inthistown-agents/videos/0005.mp4"
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-28",
+   "subs": 8,
+   "views": 1994,
+   "videos": 6
   }
  ]
 }

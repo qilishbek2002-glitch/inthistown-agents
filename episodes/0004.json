@@ -1,0 +1,754 @@
+{
+ "title": "In This Town, the Population Is One",
+ "description": "In this town on Mars, there is one person and one rule: never answer the radio.\n\nNew strange towns every day.\n\n#shorts #story #animation #mars",
+ "tags": [
+  "in this town",
+  "animated story",
+  "strange town",
+  "alone on mars",
+  "short story",
+  "animation",
+  "mystery"
+ ],
+ "seed": 14,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "music": "mystery",
+ "cast": {
+  "max": {
+   "shirt": "#f1f1f4",
+   "pants": "#e07a2f",
+   "hair": "#3a2418"
+  },
+  "eve": {
+   "shirt": "#f1f1f4",
+   "pants": "#2f8fd0",
+   "hair": "#b5532d",
+   "style": "long",
+   "skin": "#e0a878"
+  },
+  "c1": {
+   "shirt": "#f1f1f4",
+   "pants": "#4fae72",
+   "style": "bald",
+   "skin": "#a8693f"
+  },
+  "c2": {
+   "shirt": "#f1f1f4",
+   "pants": "#8a5bc7",
+   "hair": "#17110f",
+   "style": "long"
+  },
+  "c3": {
+   "shirt": "#f1f1f4",
+   "pants": "#ffd34d",
+   "hair": "#d9a441"
+  },
+  "kid": {
+   "shirt": "#f1f1f4",
+   "pants": "#ff5f6d",
+   "hair": "#1f1714",
+   "skin": "#c98a5a"
+  }
+ },
+ "lines": [
+  {
+   "text": "In this town, the population is one.",
+   "set": "mars",
+   "time": "dusk",
+   "cam": "push",
+   "zoom": 0.62,
+   "focus": [
+    0,
+    0.2,
+    0
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "x": 0.65,
+     "z": -1,
+     "text": "TOWN\nPOP. 1"
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": -0.95,
+     "z": 0.3,
+     "face": 10,
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Just me, on Mars, with one rule.",
+   "set": "mars",
+   "time": "dusk",
+   "cam": "wide",
+   "zoom": 1,
+   "sfx": "wind",
+   "actors": [
+    {
+     "who": "max",
+     "x": 0,
+     "z": -3,
+     "to": [
+      0,
+      0.8
+     ],
+     "act": "walk",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Never answer the radio.",
+   "set": "home",
+   "time": "night",
+   "cam": "push",
+   "zoom": 0.95,
+   "sfx": "boom",
+   "wall": "#8aa0b8",
+   "gap": 0.3,
+   "props": [
+    {
+     "type": "sign",
+     "x": 0,
+     "z": -3.2,
+     "text": "NEVER\nANSWER\nTHE RADIO",
+     "y": 1.3
+    },
+    {
+     "type": "table",
+     "x": 0,
+     "z": -1,
+     "s": 1
+    },
+    {
+     "type": "box",
+     "x": 0,
+     "y": 1.37,
+     "z": -1,
+     "w": 1.1,
+     "h": 0.62,
+     "d": 0.5,
+     "color": "#d8402f"
+    },
+    {
+     "type": "box",
+     "x": -0.22,
+     "y": 1.37,
+     "z": -0.76,
+     "w": 0.42,
+     "h": 0.4,
+     "d": 0.08,
+     "color": "#2b2430"
+    },
+    {
+     "type": "box",
+     "x": 0.28,
+     "y": 1.45,
+     "z": -0.76,
+     "w": 0.3,
+     "h": 0.14,
+     "d": 0.08,
+     "color": "#ffd34d"
+    },
+    {
+     "type": "box",
+     "x": 0.28,
+     "y": 1.24,
+     "z": -0.76,
+     "w": 0.16,
+     "h": 0.14,
+     "d": 0.08,
+     "color": "#f6ead2"
+    },
+    {
+     "type": "box",
+     "x": 0.45,
+     "y": 2.035,
+     "z": -1,
+     "w": 0.05,
+     "h": 0.75,
+     "d": 0.05,
+     "color": "#c9ccd6"
+    }
+   ]
+  },
+  {
+   "text": "Every night, at nine, it rings.",
+   "set": "home",
+   "time": "night",
+   "dark": 1,
+   "cam": "close",
+   "wall": "#8aa0b8",
+   "focus": [
+    0,
+    -0.6,
+    -0.4
+   ],
+   "zoom": 0.85,
+   "sfx": "ding",
+   "shake": 0.6,
+   "props": [
+    {
+     "type": "table",
+     "x": 0,
+     "z": -0.4,
+     "s": 1
+    },
+    {
+     "type": "box",
+     "x": 0,
+     "y": 1.37,
+     "z": -0.4,
+     "w": 1.1,
+     "h": 0.62,
+     "d": 0.5,
+     "color": "#d8402f"
+    },
+    {
+     "type": "box",
+     "x": -0.22,
+     "y": 1.37,
+     "z": -0.16000000000000003,
+     "w": 0.42,
+     "h": 0.4,
+     "d": 0.08,
+     "color": "#2b2430"
+    },
+    {
+     "type": "box",
+     "x": 0.28,
+     "y": 1.45,
+     "z": -0.16000000000000003,
+     "w": 0.3,
+     "h": 0.14,
+     "d": 0.08,
+     "color": "#ffd34d"
+    },
+    {
+     "type": "box",
+     "x": 0.28,
+     "y": 1.24,
+     "z": -0.16000000000000003,
+     "w": 0.16,
+     "h": 0.14,
+     "d": 0.08,
+     "color": "#f6ead2"
+    },
+    {
+     "type": "box",
+     "x": 0.45,
+     "y": 2.035,
+     "z": -0.4,
+     "w": 0.05,
+     "h": 0.75,
+     "d": 0.05,
+     "color": "#c9ccd6"
+    }
+   ]
+  },
+  {
+   "text": "For six years, I let it ring.",
+   "set": "home",
+   "time": "night",
+   "dark": 1,
+   "cam": "wide",
+   "wall": "#8aa0b8",
+   "zoom": 1.35,
+   "focus": [
+    0,
+    -0.3,
+    0
+   ],
+   "props": [
+    {
+     "type": "table",
+     "x": 1.1,
+     "z": -1.2,
+     "s": 1
+    },
+    {
+     "type": "box",
+     "x": 1.1,
+     "y": 1.37,
+     "z": -1.2,
+     "w": 1.1,
+     "h": 0.62,
+     "d": 0.5,
+     "color": "#d8402f"
+    },
+    {
+     "type": "box",
+     "x": 0.8800000000000001,
+     "y": 1.37,
+     "z": -0.96,
+     "w": 0.42,
+     "h": 0.4,
+     "d": 0.08,
+     "color": "#2b2430"
+    },
+    {
+     "type": "box",
+     "x": 1.3800000000000001,
+     "y": 1.45,
+     "z": -0.96,
+     "w": 0.3,
+     "h": 0.14,
+     "d": 0.08,
+     "color": "#ffd34d"
+    },
+    {
+     "type": "box",
+     "x": 1.3800000000000001,
+     "y": 1.24,
+     "z": -0.96,
+     "w": 0.16,
+     "h": 0.14,
+     "d": 0.08,
+     "color": "#f6ead2"
+    },
+    {
+     "type": "box",
+     "x": 1.55,
+     "y": 2.035,
+     "z": -1.2,
+     "w": 0.05,
+     "h": 0.75,
+     "d": 0.05,
+     "color": "#c9ccd6"
+    },
+    {
+     "type": "bench",
+     "x": -0.9,
+     "z": -0.6
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": -0.9,
+     "z": -0.35,
+     "y": 0.02,
+     "act": "sit",
+     "face": 20,
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Last night, I picked up.",
+   "set": "home",
+   "time": "night",
+   "dark": 1,
+   "cam": "close",
+   "wall": "#8aa0b8",
+   "zoom": 0.55,
+   "focus": [
+    0.05,
+    -0.2,
+    0
+   ],
+   "sfx": "lock",
+   "props": [
+    {
+     "type": "table",
+     "x": 0.7,
+     "z": -0.6,
+     "s": 1
+    },
+    {
+     "type": "box",
+     "x": 0.7,
+     "y": 1.37,
+     "z": -0.6,
+     "w": 1.1,
+     "h": 0.62,
+     "d": 0.5,
+     "color": "#d8402f"
+    },
+    {
+     "type": "box",
+     "x": 0.48,
+     "y": 1.37,
+     "z": -0.36,
+     "w": 0.42,
+     "h": 0.4,
+     "d": 0.08,
+     "color": "#2b2430"
+    },
+    {
+     "type": "box",
+     "x": 0.98,
+     "y": 1.45,
+     "z": -0.36,
+     "w": 0.3,
+     "h": 0.14,
+     "d": 0.08,
+     "color": "#ffd34d"
+    },
+    {
+     "type": "box",
+     "x": 0.98,
+     "y": 1.24,
+     "z": -0.36,
+     "w": 0.16,
+     "h": 0.14,
+     "d": 0.08,
+     "color": "#f6ead2"
+    },
+    {
+     "type": "box",
+     "x": 1.15,
+     "y": 2.035,
+     "z": -0.6,
+     "w": 0.05,
+     "h": 0.75,
+     "d": 0.05,
+     "color": "#c9ccd6"
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": -0.75,
+     "z": -0.3,
+     "face": 70,
+     "act": "reach",
+     "mood": "scared"
+    }
+   ]
+  },
+  {
+   "text": "\"Hello? Are you alone too?\"",
+   "set": "home",
+   "time": "night",
+   "dark": 1,
+   "cam": "close",
+   "wall": "#8aa0b8",
+   "focus": [
+    0,
+    -0.1,
+    0
+   ],
+   "zoom": 0.9,
+   "voice": "af_heart",
+   "speed": 0.95,
+   "gap": 0.4,
+   "actors": [
+    {
+     "who": "max",
+     "x": 0,
+     "z": 0,
+     "face": 8,
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "text": "She lived just behind the hill.",
+   "set": "mars",
+   "time": "night",
+   "cam": "wide",
+   "zoom": 1.1,
+   "actors": [
+    {
+     "who": "max",
+     "x": -0.4,
+     "z": -5,
+     "to": [
+      0.3,
+      2
+     ],
+     "act": "run",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Same house. Same rule. Same sign.",
+   "set": "mars",
+   "time": "dusk",
+   "cam": "push",
+   "zoom": 0.68,
+   "focus": [
+    0,
+    0.5,
+    0
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "x": 0,
+     "z": -1.6,
+     "text": "TOWN\nPOP. 1",
+     "y": 1.35
+    },
+    {
+     "type": "box",
+     "x": -0.9,
+     "y": 0.75,
+     "z": -1.6,
+     "w": 0.14,
+     "h": 1.5,
+     "d": 0.14,
+     "color": "#7a4a2b"
+    },
+    {
+     "type": "box",
+     "x": 0.9,
+     "y": 0.75,
+     "z": -1.6,
+     "w": 0.14,
+     "h": 1.5,
+     "d": 0.14,
+     "color": "#7a4a2b"
+    }
+   ],
+   "actors": [
+    {
+     "who": "eve",
+     "x": 0.85,
+     "z": 0.2,
+     "face": -50,
+     "mood": "shock"
+    },
+    {
+     "who": "max",
+     "x": -0.85,
+     "z": 0.2,
+     "face": 50,
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "text": "Then we climbed higher, and saw the rest.",
+   "set": "mars",
+   "time": "dusk",
+   "cam": "over",
+   "zoom": 0.7,
+   "focus": [
+    0.2,
+    0.4,
+    0
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "x": 0.1,
+     "z": -8,
+     "text": "POP. 1",
+     "s": 0.9
+    },
+    {
+     "type": "sign",
+     "x": -3.2,
+     "z": -13,
+     "text": "POP. 1",
+     "s": 0.9
+    },
+    {
+     "type": "sign",
+     "x": 2.6,
+     "z": -15,
+     "text": "POP. 1",
+     "s": 0.9
+    },
+    {
+     "type": "sign",
+     "x": -0.6,
+     "z": -20,
+     "text": "POP. 1",
+     "s": 0.9
+    },
+    {
+     "type": "sign",
+     "x": -5,
+     "z": -24,
+     "text": "POP. 1",
+     "s": 0.9
+    },
+    {
+     "type": "sign",
+     "x": 4.5,
+     "z": -26,
+     "text": "POP. 1",
+     "s": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": -0.6,
+     "z": -0.8,
+     "face": 180,
+     "act": "point"
+    },
+    {
+     "who": "eve",
+     "x": 0.8,
+     "z": -0.8,
+     "face": 180
+    }
+   ]
+  },
+  {
+   "text": "Hundreds of towns. One person in each.",
+   "set": "mars",
+   "time": "dusk",
+   "cam": "rise",
+   "zoom": 0.72,
+   "sfx": "boom",
+   "gap": 0.35,
+   "actors": [
+    {
+     "who": "c1",
+     "x": -1.5,
+     "z": 0.6,
+     "mood": "sad",
+     "tag": "POP. 1"
+    },
+    {
+     "who": "c2",
+     "x": 1.5,
+     "z": -1,
+     "mood": "sad",
+     "tag": "POP. 1"
+    },
+    {
+     "who": "c3",
+     "x": -1.9,
+     "z": -4.2,
+     "mood": "sad",
+     "tag": "POP. 1"
+    },
+    {
+     "who": "kid",
+     "x": 1.9,
+     "z": -6,
+     "mood": "sad",
+     "tag": "POP. 1"
+    },
+    {
+     "who": "c1",
+     "x": -2.2,
+     "z": -9,
+     "mood": "sad",
+     "tag": "POP. 1"
+    }
+   ]
+  },
+  {
+   "text": "So tonight, we're calling the next one.",
+   "set": "home",
+   "time": "night",
+   "cam": "close",
+   "wall": "#8aa0b8",
+   "zoom": 0.5,
+   "focus": [
+    0,
+    -0.2,
+    0
+   ],
+   "props": [
+    {
+     "type": "table",
+     "x": 0,
+     "z": -0.3,
+     "s": 1
+    },
+    {
+     "type": "box",
+     "x": 0,
+     "y": 1.37,
+     "z": -0.3,
+     "w": 1.1,
+     "h": 0.62,
+     "d": 0.5,
+     "color": "#d8402f"
+    },
+    {
+     "type": "box",
+     "x": -0.22,
+     "y": 1.37,
+     "z": -0.06,
+     "w": 0.42,
+     "h": 0.4,
+     "d": 0.08,
+     "color": "#2b2430"
+    },
+    {
+     "type": "box",
+     "x": 0.28,
+     "y": 1.45,
+     "z": -0.06,
+     "w": 0.3,
+     "h": 0.14,
+     "d": 0.08,
+     "color": "#ffd34d"
+    },
+    {
+     "type": "box",
+     "x": 0.28,
+     "y": 1.24,
+     "z": -0.06,
+     "w": 0.16,
+     "h": 0.14,
+     "d": 0.08,
+     "color": "#f6ead2"
+    },
+    {
+     "type": "box",
+     "x": 0.45,
+     "y": 2.035,
+     "z": -0.3,
+     "w": 0.05,
+     "h": 0.75,
+     "d": 0.05,
+     "color": "#c9ccd6"
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": -1.15,
+     "z": -0.5,
+     "face": 45,
+     "mood": "happy",
+     "act": "reach"
+    },
+    {
+     "who": "eve",
+     "x": 1.15,
+     "z": -0.5,
+     "face": -45,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "text": "\"Hello? In this town...\"",
+   "set": "home",
+   "time": "dusk",
+   "cam": "close",
+   "wall": "#c9a27a",
+   "voice": "am_puck",
+   "speed": 1,
+   "gap": 0.05,
+   "actors": [
+    {
+     "who": "kid",
+     "x": 0,
+     "z": 0,
+     "face": 5,
+     "mood": "shock",
+     "talk": true
+    }
+   ]
+  }
+ ]
+}
