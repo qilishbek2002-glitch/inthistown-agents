@@ -13,6 +13,12 @@
    "id": "JQ3tVi44wIY",
    "uploaded": "2026-12-27",
    "publish_at": "2026-12-27T20:30:00+05:00"
+  },
+  {
+   "ep": "0002",
+   "id": "p1iGu8Pzqfs",
+   "uploaded": "2026-12-28",
+   "publish_at": "2026-12-28T20:00:00+05:00"
   }
  ],
  "ideas": [
@@ -33,10 +39,6 @@
   "videos": 4
  },
  "queue": [
-  {
-   "ep": "0002",
-   "url": "https://raw.githubusercontent.com/qilishbek2002-glitch/inthistown-agents/videos/0002.mp4"
-  },
   {
    "ep": "0003",
    "url": "https://raw.githubusercontent.com/qilishbek2002-glitch/inthistown-agents/videos/0003.mp4"
