@@ -1,0 +1,599 @@
+{
+ "title": "In This Town, Every Child Goes Outside at Night",
+ "description": "In this town, parents send their children out every night. One new dad said no.\n\nNew strange towns every day.\n\n#shorts #story #animation",
+ "tags": [
+  "in this town",
+  "animated story",
+  "strange town",
+  "mystery",
+  "short story",
+  "animation"
+ ],
+ "seed": 34,
+ "voice": "am_onyx",
+ "speed": 1.12,
+ "music": "mystery",
+ "cast": {
+  "ben": {
+   "shirt": "#3f7fbf",
+   "pants": "#3a3f4c",
+   "hair": "#6b3d20"
+  },
+  "mia": {
+   "kid": true,
+   "shirt": "#ffd34d",
+   "pants": "#e4572e",
+   "hair": "#7a3b1c",
+   "skin": "#f2c08f",
+   "style": "long"
+  },
+  "mom": {
+   "shirt": "#b65fa8",
+   "pants": "#3d3a5c",
+   "hair": "#1f1714",
+   "style": "long",
+   "skin": "#a8693f"
+  },
+  "k1": {
+   "kid": true,
+   "shirt": "#ff5f6d",
+   "pants": "#4b6cb7",
+   "hair": "#1f1714",
+   "skin": "#a8693f"
+  },
+  "k2": {
+   "kid": true,
+   "shirt": "#4fae72",
+   "pants": "#5a4632",
+   "hair": "#d9a441",
+   "skin": "#f2c08f",
+   "style": "long"
+  },
+  "k3": {
+   "kid": true,
+   "shirt": "#8a5bc7",
+   "pants": "#2f4b7c",
+   "hair": "#17110f",
+   "skin": "#8c5636"
+  },
+  "k4": {
+   "kid": true,
+   "shirt": "#ff9a3d",
+   "pants": "#3b4a3f",
+   "hair": "#5b3420",
+   "skin": "#f2c08f"
+  },
+  "k5": {
+   "kid": true,
+   "shirt": "#5cc8e8",
+   "pants": "#54408c",
+   "hair": "#c0562e",
+   "skin": "#f2c08f",
+   "style": "long"
+  },
+  "k6": {
+   "kid": true,
+   "shirt": "#f1f1f4",
+   "pants": "#c94f4f",
+   "hair": "#17110f",
+   "skin": "#c98a5a"
+  }
+ },
+ "lines": [
+  {
+   "text": "In this town, every child goes outside at night.",
+   "set": "street",
+   "time": "night",
+   "windows": 1,
+   "cam": "push",
+   "zoom": 0.85,
+   "focus": [
+    0,
+    -0.4,
+    0
+   ],
+   "actors": [
+    {
+     "who": "k2",
+     "x": 0,
+     "z": -1.6,
+     "to": [
+      0,
+      1
+     ],
+     "act": "walk"
+    },
+    {
+     "who": "k1",
+     "x": -1.2,
+     "z": -2.8,
+     "to": [
+      -1.1,
+      -0.3
+     ],
+     "act": "walk"
+    },
+    {
+     "who": "k3",
+     "x": 1.2,
+     "z": -2.8,
+     "to": [
+      1.1,
+      -0.3
+     ],
+     "act": "walk"
+    },
+    {
+     "who": "k5",
+     "x": 0,
+     "z": -4.6,
+     "to": [
+      0,
+      -2.2
+     ],
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "Parents just open the door, and wave goodbye.",
+   "set": "porch",
+   "time": "night",
+   "windows": 1,
+   "cam": "pull",
+   "zoom": 0.85,
+   "focus": [
+    0,
+    -0.1,
+    0.8
+   ],
+   "actors": [
+    {
+     "who": "mom",
+     "x": -0.5,
+     "z": 0.1,
+     "mood": "happy",
+     "act": "talk"
+    },
+    {
+     "who": "k1",
+     "x": 0.5,
+     "z": 1,
+     "to": [
+      0.7,
+      2.6
+     ],
+     "act": "walk"
+    }
+   ]
+  },
+  {
+   "text": "Nobody tells you why.",
+   "set": "street",
+   "time": "night",
+   "windows": 1,
+   "cam": "close",
+   "sfx": "wind",
+   "actors": [
+    {
+     "who": "ben",
+     "x": 0,
+     "z": 0,
+     "mood": "sad",
+     "act": "look"
+    }
+   ]
+  },
+  {
+   "text": "I was new here. So I said no.",
+   "set": "home",
+   "time": "night",
+   "cam": "push",
+   "zoom": 0.8,
+   "focus": [
+    0,
+    0,
+    0
+   ],
+   "actors": [
+    {
+     "who": "ben",
+     "x": 0.7,
+     "z": -0.6,
+     "face": -20,
+     "mood": "angry",
+     "act": "point"
+    },
+    {
+     "who": "mia",
+     "x": -0.8,
+     "z": 0.2,
+     "face": 20,
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "text": "I locked the door. My daughter begged me all night.",
+   "set": "home",
+   "time": "night",
+   "cam": "push",
+   "zoom": 0.85,
+   "sfx": "lock",
+   "focus": [
+    0.9,
+    -0.2,
+    -1.8
+   ],
+   "actors": [
+    {
+     "who": "ben",
+     "x": 1.6,
+     "z": -2.6,
+     "mood": "calm"
+    },
+    {
+     "who": "mia",
+     "x": 0.4,
+     "z": -1.5,
+     "face": 140,
+     "mood": "sad",
+     "act": "reach"
+    }
+   ]
+  },
+  {
+   "text": "At nine in the morning, it was still dark.",
+   "set": "street",
+   "time": "night",
+   "cam": "pull",
+   "zoom": 0.9,
+   "sfx": "boom",
+   "focus": [
+    0,
+    0.2,
+    0
+   ],
+   "actors": [
+    {
+     "who": "ben",
+     "x": 0,
+     "z": 0,
+     "mood": "shock",
+     "tag": "9:00 AM"
+    }
+   ]
+  },
+  {
+   "text": "Then I saw them. All the children, in a circle.",
+   "set": "square",
+   "time": "night",
+   "cam": "rise",
+   "zoom": 0.85,
+   "focus": [
+    0,
+    0,
+    -0.4
+   ],
+   "actors": [
+    {
+     "who": "k1",
+     "x": 1.37,
+     "z": 0.69,
+     "face": -129,
+     "act": "idle",
+     "mood": "calm"
+    },
+    {
+     "who": "k2",
+     "x": 1.71,
+     "z": -0.79,
+     "face": -77,
+     "act": "idle",
+     "mood": "calm"
+    },
+    {
+     "who": "k3",
+     "x": 0.76,
+     "z": -1.98,
+     "face": -26,
+     "act": "idle",
+     "mood": "calm"
+    },
+    {
+     "who": "k4",
+     "x": -0.76,
+     "z": -1.98,
+     "face": 26,
+     "act": "idle",
+     "mood": "calm"
+    },
+    {
+     "who": "k5",
+     "x": -1.71,
+     "z": -0.79,
+     "face": 77,
+     "act": "idle",
+     "mood": "calm"
+    },
+    {
+     "who": "k6",
+     "x": -1.37,
+     "z": 0.69,
+     "face": 129,
+     "act": "idle",
+     "mood": "calm"
+    }
+   ]
+  },
+  {
+   "text": "With one empty space.",
+   "set": "square",
+   "time": "night",
+   "cam": "top",
+   "zoom": 1.2,
+   "focus": [
+    0,
+    0,
+    -0.3
+   ],
+   "actors": [
+    {
+     "who": "k1",
+     "x": 1.37,
+     "z": 0.69,
+     "face": -129,
+     "act": "look",
+     "mood": "sad"
+    },
+    {
+     "who": "k2",
+     "x": 1.71,
+     "z": -0.79,
+     "face": -77,
+     "act": "look",
+     "mood": "sad"
+    },
+    {
+     "who": "k3",
+     "x": 0.76,
+     "z": -1.98,
+     "face": -26,
+     "act": "look",
+     "mood": "sad"
+    },
+    {
+     "who": "k4",
+     "x": -0.76,
+     "z": -1.98,
+     "face": 26,
+     "act": "look",
+     "mood": "sad"
+    },
+    {
+     "who": "k5",
+     "x": -1.71,
+     "z": -0.79,
+     "face": 77,
+     "act": "look",
+     "mood": "sad"
+    },
+    {
+     "who": "k6",
+     "x": -1.37,
+     "z": 0.69,
+     "face": 129,
+     "act": "look",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "text": "She ran in. And they all jumped.",
+   "set": "square",
+   "time": "night",
+   "cam": "wide",
+   "zoom": 1.1,
+   "focus": [
+    0,
+    -0.6,
+    0
+   ],
+   "actors": [
+    {
+     "who": "k1",
+     "x": 1.37,
+     "z": 0.69,
+     "face": -129,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "k2",
+     "x": 1.71,
+     "z": -0.79,
+     "face": -77,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "k3",
+     "x": 0.76,
+     "z": -1.98,
+     "face": -26,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "k4",
+     "x": -0.76,
+     "z": -1.98,
+     "face": 26,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "k5",
+     "x": -1.71,
+     "z": -0.79,
+     "face": 77,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "k6",
+     "x": -1.37,
+     "z": 0.69,
+     "face": 129,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "mia",
+     "x": 0,
+     "z": 4.2,
+     "to": [
+      0,
+      1.35
+     ],
+     "act": "run",
+     "pace": 1.6
+    }
+   ]
+  },
+  {
+   "text": "And the sun woke up.",
+   "set": "square",
+   "time": "dusk",
+   "cam": "low",
+   "zoom": 0.62,
+   "sfx": "ding",
+   "focus": [
+    -0.3,
+    0.15,
+    0
+   ],
+   "actors": [
+    {
+     "who": "mia",
+     "x": 0.0,
+     "z": 1.35,
+     "face": 0,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "k1",
+     "x": 1.37,
+     "z": 0.69,
+     "face": 0,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "k2",
+     "x": 1.71,
+     "z": -0.79,
+     "face": 0,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "k3",
+     "x": 0.76,
+     "z": -1.98,
+     "face": 0,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "k4",
+     "x": -0.76,
+     "z": -1.98,
+     "face": 0,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "k5",
+     "x": -1.71,
+     "z": -0.79,
+     "face": 0,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "k6",
+     "x": -1.37,
+     "z": 0.69,
+     "face": 0,
+     "act": "cheer",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "text": "They were never in danger. They were our alarm clock.",
+   "set": "street",
+   "time": "day",
+   "cam": "push",
+   "zoom": 0.85,
+   "focus": [
+    0,
+    -0.1,
+    0
+   ],
+   "actors": [
+    {
+     "who": "ben",
+     "x": 0.65,
+     "z": 0,
+     "face": -12,
+     "mood": "happy"
+    },
+    {
+     "who": "mia",
+     "x": -0.65,
+     "z": 0.4,
+     "face": 12,
+     "mood": "happy",
+     "act": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "So tonight, I open the door myself. Because in this town...",
+   "set": "porch",
+   "time": "night",
+   "windows": 1,
+   "cam": "pull",
+   "zoom": 0.9,
+   "gap": 0.05,
+   "focus": [
+    0,
+    -0.1,
+    0.8
+   ],
+   "actors": [
+    {
+     "who": "ben",
+     "x": -0.5,
+     "z": 0.1,
+     "mood": "happy",
+     "talk": true
+    },
+    {
+     "who": "mia",
+     "x": 0.5,
+     "z": 1,
+     "to": [
+      0.7,
+      2.4
+     ],
+     "act": "walk",
+     "mood": "happy"
+    }
+   ]
+  }
+ ]
+}
