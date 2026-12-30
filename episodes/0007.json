@@ -1,0 +1,407 @@
+{
+ "title": "In This Town, Every Word Costs You a Day",
+ "description": "In this town, every word you say costs you one day. So why is the man who never stops talking the oldest one here?\n\nNew strange towns every day.\n\n#shorts #story #animation",
+ "tags": [
+  "in this town",
+  "animated story",
+  "strange town",
+  "mystery",
+  "grandpa",
+  "short story",
+  "animation"
+ ],
+ "seed": 40,
+ "voice": "af_heart",
+ "speed": 1.12,
+ "music": "warm",
+ "cast": {
+  "nora": {
+   "shirt": "#e4572e",
+   "pants": "#2f4b7c",
+   "hair": "#5b3420",
+   "style": "long"
+  },
+  "joe": {
+   "shirt": "#4fae72",
+   "pants": "#5a4632",
+   "hair": "#e6e6ea",
+   "hat": "#7a4a2b"
+  },
+  "lia": {
+   "shirt": "#8a5bc7",
+   "pants": "#2f4b7c",
+   "hair": "#17110f",
+   "style": "long",
+   "skin": "#a8693f"
+  },
+  "m1": {
+   "shirt": "#5cc8e8",
+   "pants": "#3a3f4c",
+   "hair": "#1f1714",
+   "skin": "#8c5636"
+  },
+  "m2": {
+   "shirt": "#f2b632",
+   "pants": "#54408c",
+   "hair": "#c0562e"
+  }
+ },
+ "lines": [
+  {
+   "text": "In this town, every word costs you a day.",
+   "set": "street",
+   "time": "day",
+   "cam": "push",
+   "zoom": 0.6,
+   "focus": [
+    0,
+    0.3,
+    0
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "x": 0,
+     "z": -1.2,
+     "y": 0.9,
+     "s": 1.15,
+     "text": "1 WORD =\n1 DAY"
+    }
+   ],
+   "actors": [
+    {
+     "who": "m1",
+     "x": -0.92,
+     "z": 0.6,
+     "face": 12,
+     "mood": "scared"
+    },
+    {
+     "who": "nora",
+     "x": 0.92,
+     "z": 0.6,
+     "face": -12,
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "text": "So nobody talks. Except Grandpa Joe.",
+   "set": "square",
+   "time": "day",
+   "cam": "push",
+   "zoom": 0.75,
+   "sfx": "ding",
+   "actors": [
+    {
+     "who": "joe",
+     "x": 0,
+     "z": 0.4,
+     "mood": "happy",
+     "act": "talk",
+     "tag": "BLAH BLAH"
+    },
+    {
+     "who": "m2",
+     "x": -1.15,
+     "z": -3.2,
+     "face": -120,
+     "mood": "scared"
+    },
+    {
+     "who": "m1",
+     "x": 1.15,
+     "z": -3.2,
+     "face": 120,
+     "mood": "scared"
+    }
+   ]
+  },
+  {
+   "text": "He talks to strangers. To trees. Even to benches.",
+   "set": "square",
+   "time": "day",
+   "cam": "push",
+   "zoom": 0.62,
+   "props": [
+    {
+     "type": "bench",
+     "x": 0.75,
+     "z": -0.5,
+     "ry": -30
+    }
+   ],
+   "actors": [
+    {
+     "who": "joe",
+     "x": -0.8,
+     "z": 0.1,
+     "face": 55,
+     "mood": "happy",
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "text": "He should have been gone years ago.",
+   "set": "street",
+   "time": "dusk",
+   "cam": "close",
+   "sfx": "wind",
+   "actors": [
+    {
+     "who": "nora",
+     "x": 0,
+     "z": 0,
+     "face": -6,
+     "mood": "sad",
+     "act": "look"
+    }
+   ]
+  },
+  {
+   "text": "Instead, he just turned one hundred and nine.",
+   "set": "home",
+   "time": "dusk",
+   "cam": "push",
+   "zoom": 0.8,
+   "sfx": "boom",
+   "props": [
+    {
+     "type": "table",
+     "x": 0,
+     "z": 0.7
+    },
+    {
+     "type": "box",
+     "x": 0,
+     "y": 1.25,
+     "z": 0.7,
+     "w": 0.8,
+     "h": 0.38,
+     "d": 0.6,
+     "color": "#ff9ab5"
+    }
+   ],
+   "actors": [
+    {
+     "who": "joe",
+     "x": 0,
+     "z": -0.5,
+     "mood": "happy",
+     "act": "cheer",
+     "tag": "109"
+    }
+   ]
+  },
+  {
+   "text": "So one evening, I followed him.",
+   "set": "street",
+   "time": "dusk",
+   "windows": 1,
+   "cam": "over",
+   "zoom": 0.7,
+   "actors": [
+    {
+     "who": "joe",
+     "x": -1.3,
+     "z": -2,
+     "to": [
+      -1.3,
+      -5
+     ],
+     "act": "walk"
+    },
+    {
+     "who": "nora",
+     "x": 0.6,
+     "z": 0.2,
+     "to": [
+      0.5,
+      -1.8
+     ],
+     "act": "walk"
+    }
+   ],
+   "focus": [
+    -0.3,
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He sat down next to a girl who was crying.",
+   "set": "square",
+   "time": "dusk",
+   "cam": "push",
+   "zoom": 0.8,
+   "focus": [
+    0,
+    -0.3,
+    0
+   ],
+   "props": [
+    {
+     "type": "bench",
+     "x": 0,
+     "z": -0.1
+    }
+   ],
+   "actors": [
+    {
+     "who": "joe",
+     "x": 0.5,
+     "z": 0.05,
+     "face": -20,
+     "act": "sit",
+     "mood": "calm",
+     "y": -0.1
+    },
+    {
+     "who": "lia",
+     "x": -0.5,
+     "z": 0.05,
+     "face": 8,
+     "act": "sit",
+     "mood": "sad",
+     "y": -0.1
+    }
+   ]
+  },
+  {
+   "text": "\"How are you?\" he asked.",
+   "voice": "bm_george",
+   "speed": 0.95,
+   "set": "square",
+   "time": "dusk",
+   "cam": "close",
+   "actors": [
+    {
+     "who": "joe",
+     "x": 0,
+     "z": 0,
+     "face": -15,
+     "mood": "happy",
+     "talk": true
+    }
+   ]
+  },
+  {
+   "text": "And then, for once, he was quiet. He listened.",
+   "set": "square",
+   "time": "dusk",
+   "cam": "push",
+   "zoom": 0.85,
+   "focus": [
+    0,
+    -0.3,
+    0
+   ],
+   "props": [
+    {
+     "type": "bench",
+     "x": 0,
+     "z": -0.1
+    }
+   ],
+   "actors": [
+    {
+     "who": "joe",
+     "x": 0.5,
+     "z": 0.05,
+     "face": -35,
+     "act": "sit",
+     "mood": "calm",
+     "y": -0.1
+    },
+    {
+     "who": "lia",
+     "x": -0.5,
+     "z": 0.05,
+     "face": 25,
+     "act": "sit",
+     "mood": "happy",
+     "talk": true,
+     "y": -0.1
+    }
+   ]
+  },
+  {
+   "text": "Words only cost a day when nobody listens.",
+   "set": "street",
+   "time": "day",
+   "cam": "close",
+   "sfx": "ding",
+   "actors": [
+    {
+     "who": "nora",
+     "x": 0,
+     "z": 0,
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "text": "If somebody does, you both get it back.",
+   "set": "square",
+   "time": "day",
+   "cam": "wide",
+   "zoom": 0.88,
+   "actors": [
+    {
+     "who": "joe",
+     "x": 0,
+     "z": 0,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "lia",
+     "x": -1.4,
+     "z": -0.2,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "nora",
+     "x": 1.4,
+     "z": -0.2,
+     "act": "cheer",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "text": "So sit down. Tell me everything. Because in this town...",
+   "gap": 0.05,
+   "set": "square",
+   "time": "day",
+   "cam": "push",
+   "zoom": 0.8,
+   "focus": [
+    0,
+    -0.3,
+    0
+   ],
+   "props": [
+    {
+     "type": "bench",
+     "x": 0,
+     "z": -0.1
+    }
+   ],
+   "actors": [
+    {
+     "who": "nora",
+     "x": 0.5,
+     "z": 0.05,
+     "face": 0,
+     "act": "sit",
+     "mood": "happy",
+     "talk": true,
+     "y": -0.1
+    }
+   ]
+  }
+ ]
+}
