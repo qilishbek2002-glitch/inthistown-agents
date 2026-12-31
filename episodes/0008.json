@@ -1,0 +1,776 @@
+{
+ "title": "In This Town, Everyone Over Five Lives Alone",
+ "description": "In this town, you get a key and an empty house when you turn five. Then the wall knocked back.\n\nNew strange towns every day.\n\n#shorts #story #animation",
+ "tags": [
+  "in this town",
+  "animated story",
+  "strange town",
+  "mystery",
+  "family story",
+  "short story",
+  "animation"
+ ],
+ "seed": 52,
+ "voice": "bf_emma",
+ "speed": 1.12,
+ "music": "mystery",
+ "cast": {
+  "pip": {
+   "kid": true,
+   "shirt": "#ffd34d",
+   "pants": "#3f7fbf",
+   "hair": "#6b3d20",
+   "skin": "#f2c08f"
+  },
+  "mom": {
+   "shirt": "#e4572e",
+   "pants": "#3d3a5c",
+   "hair": "#6b3d20",
+   "style": "long"
+  },
+  "gramps": {
+   "shirt": "#4b6cb7",
+   "pants": "#5a4632",
+   "hair": "#e6e6ea",
+   "hat": "#2f6f4e"
+  }
+ },
+ "lines": [
+  {
+   "text": "In this town, everyone over five lives alone.",
+   "set": "street",
+   "time": "day",
+   "cam": "push",
+   "zoom": 0.72,
+   "focus": [
+    0,
+    -0.1,
+    0
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "x": 0,
+     "z": -1.3,
+     "y": 0.75,
+     "s": 1.15,
+     "text": "OVER 5?\nLIVE ALONE"
+    }
+   ],
+   "actors": [
+    {
+     "who": "pip",
+     "x": 0,
+     "z": 0.7,
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "text": "My birthday gift? A key, and an empty house.",
+   "set": "porch",
+   "time": "day",
+   "cam": "push",
+   "zoom": 0.8,
+   "sfx": "ding",
+   "focus": [
+    0,
+    -0.2,
+    0.6
+   ],
+   "props": [
+    {
+     "type": "key",
+     "x": 0.05,
+     "y": 1.0,
+     "z": 1.2,
+     "s": 1.1
+    }
+   ],
+   "actors": [
+    {
+     "who": "mom",
+     "x": 0.95,
+     "z": 0.5,
+     "face": -50,
+     "act": "give",
+     "mood": "sad"
+    },
+    {
+     "who": "pip",
+     "x": -0.85,
+     "z": 0.9,
+     "face": 45,
+     "mood": "scared"
+    }
+   ]
+  },
+  {
+   "text": "The first night, I cried into the wall.",
+   "set": "home",
+   "time": "night",
+   "cam": "push",
+   "zoom": 1.05,
+   "wall": "#8f7fc0",
+   "focus": [
+    0,
+    -0.3,
+    0
+   ],
+   "props": [
+    {
+     "type": "bed",
+     "x": 0,
+     "z": -1.0
+    }
+   ],
+   "actors": [
+    {
+     "who": "pip",
+     "x": 0,
+     "z": 0.35,
+     "y": 0.25,
+     "act": "sit",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "text": "And the wall knocked back.",
+   "set": "home",
+   "time": "night",
+   "cam": "close",
+   "sfx": "lock",
+   "wall": "#8f7fc0",
+   "focus": [
+    0,
+    -0.55,
+    0
+   ],
+   "gap": 0.3,
+   "actors": [
+    {
+     "who": "pip",
+     "x": 0,
+     "z": 0,
+     "mood": "shock",
+     "face": -8
+    }
+   ]
+  },
+  {
+   "text": "Every single night. Knock, knock.",
+   "set": "home",
+   "time": "dusk",
+   "cam": "push",
+   "zoom": 1.0,
+   "sfx": "lock",
+   "wall": "#8f7fc0",
+   "focus": [
+    -0.45,
+    -0.3,
+    0
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 0,
+     "y": 1.8,
+     "z": 0,
+     "w": 0.24,
+     "h": 3.6,
+     "d": 3,
+     "color": "#c9785a"
+    }
+   ],
+   "actors": [
+    {
+     "who": "pip",
+     "x": -0.75,
+     "z": 0.5,
+     "face": 75,
+     "act": "reach",
+     "mood": "calm"
+    }
+   ]
+  },
+  {
+   "text": "So I pulled out one brick.",
+   "set": "home",
+   "time": "dusk",
+   "cam": "push",
+   "zoom": 0.95,
+   "sfx": "boom",
+   "focus": [
+    0,
+    0,
+    0
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": -2.32,
+     "y": 2.3,
+     "z": -0.8,
+     "w": 3.4,
+     "h": 4.6,
+     "d": 0.3,
+     "color": "#c9785a"
+    },
+    {
+     "type": "box",
+     "x": 2.32,
+     "y": 2.3,
+     "z": -0.8,
+     "w": 3.4,
+     "h": 4.6,
+     "d": 0.3,
+     "color": "#c9785a"
+    },
+    {
+     "type": "box",
+     "x": 0,
+     "y": 0.675,
+     "z": -0.8,
+     "w": 1.26,
+     "h": 1.35,
+     "d": 0.3,
+     "color": "#c9785a"
+    },
+    {
+     "type": "box",
+     "x": 0,
+     "y": 3.675,
+     "z": -0.8,
+     "w": 1.26,
+     "h": 1.8499999999999996,
+     "d": 0.3,
+     "color": "#c9785a"
+    },
+    {
+     "type": "box",
+     "x": -1.3,
+     "y": 0.63,
+     "z": -0.66,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": 1.25,
+     "y": 1.13,
+     "z": -0.66,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": -1.1,
+     "y": 3.23,
+     "z": -0.66,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": 1.2,
+     "y": 3.43,
+     "z": -0.66,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": -1.5,
+     "y": 2.03,
+     "z": -0.66,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": 1.5,
+     "y": 2.33,
+     "z": -0.66,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": -0.1,
+     "y": 3.63,
+     "z": -0.66,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": 0,
+     "y": 2.05,
+     "z": -1.1,
+     "w": 1.3,
+     "h": 1.4,
+     "d": 0.1,
+     "color": "#2b2023"
+    },
+    {
+     "type": "box",
+     "x": 0.2,
+     "y": 1.975,
+     "z": -0.5,
+     "w": 0.9,
+     "h": 0.45,
+     "d": 0.45,
+     "color": "#a85a41",
+     "to": [
+      0.95,
+      0.9
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "pip",
+     "x": -0.5,
+     "z": 0.6,
+     "face": 150,
+     "act": "reach",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "text": "It was my mom.",
+   "set": "home",
+   "time": "day",
+   "cam": "close",
+   "focus": [
+    0,
+    0.1,
+    0.3
+   ],
+   "gap": 0.4,
+   "props": [
+    {
+     "type": "box",
+     "x": -2.36,
+     "y": 2.3,
+     "z": 0.6,
+     "w": 3.4,
+     "h": 4.6,
+     "d": 0.3,
+     "color": "#c9785a"
+    },
+    {
+     "type": "box",
+     "x": 2.36,
+     "y": 2.3,
+     "z": 0.6,
+     "w": 3.4,
+     "h": 4.6,
+     "d": 0.3,
+     "color": "#c9785a"
+    },
+    {
+     "type": "box",
+     "x": 0,
+     "y": 0.65,
+     "z": 0.6,
+     "w": 1.34,
+     "h": 1.3,
+     "d": 0.3,
+     "color": "#c9785a"
+    },
+    {
+     "type": "box",
+     "x": 0,
+     "y": 3.725,
+     "z": 0.6,
+     "w": 1.34,
+     "h": 1.7499999999999996,
+     "d": 0.3,
+     "color": "#c9785a"
+    },
+    {
+     "type": "box",
+     "x": -1.3,
+     "y": 0.63,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": 1.25,
+     "y": 1.13,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": -1.1,
+     "y": 3.23,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": 1.2,
+     "y": 3.43,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": -1.5,
+     "y": 2.03,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": 1.5,
+     "y": 2.33,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": -0.1,
+     "y": 3.63,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    }
+   ],
+   "actors": [
+    {
+     "who": "mom",
+     "x": 0,
+     "z": 0,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "text": "She moved in next door the very same day.",
+   "set": "street",
+   "time": "day",
+   "cam": "push",
+   "zoom": 0.75,
+   "focus": [
+    0,
+    -0.1,
+    0
+   ],
+   "actors": [
+    {
+     "who": "pip",
+     "x": -0.75,
+     "z": -0.6,
+     "to": [
+      -0.75,
+      1.4
+     ],
+     "act": "walk",
+     "mood": "sad"
+    },
+    {
+     "who": "mom",
+     "x": 0.85,
+     "z": -3.2,
+     "to": [
+      0.85,
+      -0.8
+     ],
+     "act": "walk",
+     "mood": "happy",
+     "look": {
+      "bag": "#a86b3c"
+     }
+    }
+   ]
+  },
+  {
+   "text": "And behind her wall? Grandpa.",
+   "set": "home",
+   "time": "day",
+   "cam": "close",
+   "sfx": "ding",
+   "wall": "#8ecae6",
+   "focus": [
+    0,
+    0.1,
+    0.3
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": -2.36,
+     "y": 2.3,
+     "z": 0.6,
+     "w": 3.4,
+     "h": 4.6,
+     "d": 0.3,
+     "color": "#6fa8a0"
+    },
+    {
+     "type": "box",
+     "x": 2.36,
+     "y": 2.3,
+     "z": 0.6,
+     "w": 3.4,
+     "h": 4.6,
+     "d": 0.3,
+     "color": "#6fa8a0"
+    },
+    {
+     "type": "box",
+     "x": 0,
+     "y": 0.65,
+     "z": 0.6,
+     "w": 1.34,
+     "h": 1.3,
+     "d": 0.3,
+     "color": "#6fa8a0"
+    },
+    {
+     "type": "box",
+     "x": 0,
+     "y": 3.775,
+     "z": 0.6,
+     "w": 1.34,
+     "h": 1.6499999999999995,
+     "d": 0.3,
+     "color": "#6fa8a0"
+    },
+    {
+     "type": "box",
+     "x": -1.3,
+     "y": 0.63,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": 1.25,
+     "y": 1.13,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": -1.1,
+     "y": 3.23,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": 1.2,
+     "y": 3.43,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": -1.5,
+     "y": 2.03,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": 1.5,
+     "y": 2.33,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    },
+    {
+     "type": "box",
+     "x": -0.1,
+     "y": 3.63,
+     "z": 0.74,
+     "w": 0.62,
+     "h": 0.26,
+     "d": 0.08,
+     "color": "#a85a41"
+    }
+   ],
+   "actors": [
+    {
+     "who": "gramps",
+     "x": 0,
+     "z": 0,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "text": "Every wall on our street has a secret door.",
+   "set": "square",
+   "time": "day",
+   "cam": "push",
+   "zoom": 0.75,
+   "focus": [
+    0,
+    0.1,
+    0
+   ],
+   "props": [
+    {
+     "type": "door",
+     "z": 0,
+     "color": "#f7a6b4"
+    },
+    {
+     "type": "door",
+     "z": -3,
+     "color": "#8ecae6"
+    },
+    {
+     "type": "door",
+     "z": -6,
+     "color": "#f4d35e"
+    }
+   ],
+   "actors": [
+    {
+     "who": "pip",
+     "x": -0.25,
+     "z": 0.7,
+     "act": "cheer",
+     "mood": "happy"
+    },
+    {
+     "who": "mom",
+     "x": 0.4,
+     "z": -1.7,
+     "mood": "happy"
+    },
+    {
+     "who": "gramps",
+     "x": -0.35,
+     "z": -4.6,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "text": "The rule says live alone. It never says how far.",
+   "set": "home",
+   "time": "day",
+   "cam": "wide",
+   "zoom": 1.08,
+   "focus": [
+    0,
+    0.1,
+    0
+   ],
+   "props": [
+    {
+     "type": "box",
+     "x": 0,
+     "y": 1.8,
+     "z": 0,
+     "w": 0.24,
+     "h": 3.6,
+     "d": 3,
+     "color": "#c9785a"
+    }
+   ],
+   "actors": [
+    {
+     "who": "pip",
+     "x": -0.9,
+     "z": 0.4,
+     "face": 20,
+     "mood": "happy",
+     "tag": "ALONE"
+    },
+    {
+     "who": "mom",
+     "x": 0.92,
+     "z": 0.4,
+     "face": -20,
+     "mood": "happy",
+     "tag": "ALONE"
+    }
+   ]
+  },
+  {
+   "text": "So shh, don't tell the mayor. Because in this town...",
+   "set": "porch",
+   "time": "day",
+   "cam": "push",
+   "zoom": 0.95,
+   "gap": 0.05,
+   "focus": [
+    -0.6,
+    -0.4,
+    0.8
+   ],
+   "actors": [
+    {
+     "who": "pip",
+     "x": -0.95,
+     "z": 1.4,
+     "face": 8,
+     "mood": "happy",
+     "talk": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "paused": false,
- "next": 8,
+ "next": 9,
  "used": [
   "0001 tunda chiqish mumkin emas; soyali posbonlar",
   "0002 obunachilar soni bosh ustida; hamma raqamini o'chiradi",
@@ -9,6 +9,7 @@
   "0005 bitta penalti hammasini hal qiladi; mer ataylab yutqazadi, chunki mer hech qachon keta olmaydi",
   "0006 bolalar har tunda tashqariga chiqadi; ular quyoshni uyg'otar ekan (g'oya egasiniki)",
   "0007 har so'z bir kun turadi; tinglagan odam kunni qaytaradi (g'oya egasiniki)",
+  "0008 5 yoshdan katta hamma yolg'iz yashaydi; devor orqasida onasi yashar ekan, hamma devorda yashirin eshik bor (g'oya egasiniki)",
   "kanaldagi uzun videolar: zombi shahri, Santa shahri, Every Year He Ruins Our Holidays, vaqt bilan to'lash, Kids Rule the Adults"
  ],
  "videos": [
@@ -43,9 +44,7 @@
    "publish_at": "2026-12-31T20:00:00+05:00"
   }
  ],
- "ideas": [
-  "after age 5 everyone lives alone"
- ],
+ "ideas": [],
  "channel": {
   "id": "UCvA3_h7Zd_UQ4J2-OfwTgeQ",
   "title": "InThisTown!"
@@ -64,6 +63,10 @@
   {
    "ep": "0007",
    "url": "https://raw.githubusercontent.com/qilishbek2002-glitch/inthistown-agents/videos/0007.mp4"
+  },
+  {
+   "ep": "0008",
+   "url": "https://raw.githubusercontent.com/qilishbek2002-glitch/inthistown-agents/videos/0008.mp4"
   }
  ],
  "history": [
@@ -84,6 +87,12 @@
    "subs": 14,
    "views": 6328,
    "videos": 14
+  },
+  {
+   "date": "2026-12-31",
+   "subs": 15,
+   "views": 8286,
+   "videos": 18
   }
  ]
 }
