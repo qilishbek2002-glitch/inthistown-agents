@@ -35,7 +35,7 @@ def voice(ep):
 def score(ep, n):
     """musiqa va effektlar: hammasi shu yerda sintez qilinadi, mualliflik huquqi muammosi yo'q"""
     t = np.arange(n) / SR; m = np.zeros(n); r = np.random.default_rng(ep.get('seed', 1)); mood = ep.get('music', 'mystery')
-    ch = {'mystery': [[110, 130.8, 164.8], [98, 123.5, 146.8], [87.3, 110, 130.8], [82.4, 103.8, 123.5]], 'warm': [[130.8, 164.8, 196], [110, 130.8, 164.8], [87.3, 110, 130.8], [98, 123.5, 146.8]]}[mood]
+    ch = {'mystery': [[110, 130.8, 164.8], [98, 123.5, 146.8], [87.3, 110, 130.8], [82.4, 103.8, 123.5]], 'fun': [[130.8, 164.8, 196], [146.8, 174.6, 220], [98, 123.5, 146.8], [130.8, 164.8, 196]], 'sad': [[110, 130.8, 164.8], [87.3, 110, 130.8], [130.8, 155.6, 196], [98, 116.5, 146.8]], 'tense': [[82.4, 98, 123.5], [87.3, 103.8, 130.8], [82.4, 98, 123.5], [77.8, 92.5, 116.5]], 'warm': [[130.8, 164.8, 196], [110, 130.8, 164.8], [87.3, 110, 130.8], [98, 123.5, 146.8]]}[mood]
     B = 3.2
     for i in range(int(n / SR / B) + 1):
         a = int(i * B * SR); b = min(n, a + int(B * 1.25 * SR)); q = np.arange(max(0, b - a)) / SR
@@ -104,4 +104,4 @@ def main():
     asyncio.run(frames(ep, [i / FPS for i in range(int(dur * FPS))], ff.stdin.write)); ff.stdin.close()
     if ff.wait(): raise SystemExit('ffmpeg xato')
     print(out / f'{N}.mp4', round((out / f'{N}.mp4').stat().st_size / 1e6, 1), 'MB')
-main()
+if __name__ == '__main__': main()
