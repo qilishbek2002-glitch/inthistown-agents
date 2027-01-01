@@ -1,6 +1,6 @@
 {
  "paused": false,
- "next": 9,
+ "next": 10,
  "used": [
   "0001 tunda chiqish mumkin emas; soyali posbonlar",
   "0002 obunachilar soni bosh ustida; hamma raqamini o'chiradi",
@@ -10,6 +10,7 @@
   "0006 bolalar har tunda tashqariga chiqadi; ular quyoshni uyg'otar ekan (g'oya egasiniki)",
   "0007 har so'z bir kun turadi; tinglagan odam kunni qaytaradi (g'oya egasiniki)",
   "0008 5 yoshdan katta hamma yolg'iz yashaydi; devor orqasida onasi yashar ekan, hamma devorda yashirin eshik bor (g'oya egasiniki)",
+  "0009 har yolg'on uyni bir qavat balandlatadi; eng baland uy - bolalari uchun yolg'on gapirgan onaniki ekan",
   "kanaldagi uzun videolar: zombi shahri, Santa shahri, Every Year He Ruins Our Holidays, vaqt bilan to'lash, Kids Rule the Adults"
  ],
  "videos": [
@@ -69,6 +70,10 @@
   {
    "ep": "0008",
    "url": "https://raw.githubusercontent.com/qilishbek2002-glitch/inthistown-agents/videos/0008.mp4"
+  },
+  {
+   "ep": "0009",
+   "url": "https://raw.githubusercontent.com/qilishbek2002-glitch/inthistown-agents/videos/0009.mp4"
   }
  ],
  "history": [
